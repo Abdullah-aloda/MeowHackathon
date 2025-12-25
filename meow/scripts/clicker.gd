@@ -74,9 +74,7 @@ func _on_autoclick_pressed() -> void:
 
 
 func _on_auto_timer_timeout() -> void:
-	# Called every second by AutoTimer
 	if auto_unlocked:
-		# auto-click without animating the button (optional)
 		meow += click_value
 		meow_sound.play()
 		update_label_text()
