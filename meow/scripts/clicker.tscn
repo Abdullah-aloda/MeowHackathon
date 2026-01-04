@@ -70,10 +70,10 @@ Cost: 100"
 
 [node name="67" type="Label" parent="."]
 layout_mode = 0
-offset_left = 138.00002
-offset_top = 209.0
-offset_right = 473.0
-offset_bottom = 365.99997
+offset_left = 163.00009
+offset_top = 154.00012
+offset_right = 498.0001
+offset_bottom = 311.00012
 scale = Vector2(20, 20)
 text = "6       7"
 
